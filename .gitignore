@@ -1,0 +1,5 @@
+﻿.venv/
+.ipynb_checkpoints/
+__pycache__/
+data/diagram_3.5.png
+data/edf_3.8.png
